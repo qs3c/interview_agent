@@ -1,0 +1,10 @@
+# 忽略Next.js的构建输出目录
+frontend/.next/
+node_modules/
+# 忽略团队环境下的后端本地配置
+backend/uploads/
+.next/
+frontend/next/
+
+# 忽略营销文档
+doc/营销/

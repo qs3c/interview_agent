@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find backend:*)",
+      "Bash(wc -l backend/**/*.go)"
+    ]
+  }
+}
